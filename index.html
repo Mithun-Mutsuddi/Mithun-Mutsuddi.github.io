@@ -1595,5 +1595,12 @@ document.addEventListener('DOMContentLoaded', function() {
   });
 });
 </script>
+  <script>
+document.addEventListener('DOMContentLoaded', function() {
+  document.querySelectorAll('.counter').forEach(el => {
+    el.textContent = el.getAttribute('data-target');
+  });
+});
+</script>
 </body>
 </html>
