@@ -97,7 +97,7 @@
 <script>(function(){try{if(location.protocol==='http:'&&/\.github\.io$/i.test(location.hostname)){location.replace('https:'+location.href.slice(5));return;}var t=localStorage.getItem('mm-theme');if(t!=='dark'&&t!=='light'){if(t!==null)localStorage.removeItem('mm-theme');t=window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.dataset.theme=t;}catch(e){}})();</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Noto+Sans+Arabic:wght@400;700&family=Noto+Sans+Bengali:wght@400;700&family=Playfair+Display:ital,wght@0,700;0,800;1,700&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="images/avatar-400.webp" imagesrcset="images/avatar-400.webp 400w, images/avatar-96.webp 96w" imagesizes="(max-width: 639px) 92vw, 370px" fetchpriority="high">
+<link rel="preload" as="image" href="images/avatar-400.webp?v=20261202" imagesrcset="images/avatar-400.webp?v=20261202 400w, images/avatar-800.webp?v=20261202 800w" imagesizes="(max-width: 480px) 80vw, 340px" fetchpriority="high">
 <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests; default-src 'self'; base-uri 'self'; object-src 'none'; img-src 'self' data: https://i.ytimg.com https://static.cloudflareinsights.com https://hits.sh https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com https://www.googletagmanager.com https://*.googletagmanager.com https://stats.g.doubleclick.net https://www.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; connect-src 'self' https://formspree.io https://*.workers.dev https://cloudflareinsights.com https://static.cloudflareinsights.com https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com https://*.analytics.google.com https://www.googletagmanager.com https://*.googletagmanager.com https://stats.g.doubleclick.net https://www.google.com; frame-src https://www.youtube-nocookie.com; form-action 'self' mailto: https://formspree.io">
 <meta http-equiv="X-Content-Type-Options" content="nosniff">
 <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()">
@@ -155,6 +155,8 @@ section{padding:80px 0;scroll-margin-top:84px}.section-head{display:flex;justify
 .toolbar{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;margin-bottom:20px}.filters{display:flex;flex-wrap:wrap;gap:8px}.filter-btn{border:1px solid var(--line);background:var(--surface);color:var(--muted);padding:9px 15px;border-radius:999px;cursor:pointer;font-weight:700;font-size:.88rem}.filter-btn.active,.filter-btn:hover{background:var(--navy);color:#fff;border-color:var(--navy)}[data-theme="dark"] .filter-btn.active{background:var(--gold);color:var(--navy)}.search{position:relative;display:block}.ico{display:inline-block;vertical-align:-0.14em;flex-shrink:0}.hp-trap{position:absolute!important;left:-9999px!important;width:1px!important;height:1px!important;opacity:0!important;pointer-events:none!important}.search .ico{position:absolute;left:16px;top:50%;transform:translateY(-50%);color:var(--muted);pointer-events:none;z-index:2}.client-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.client-card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:22px;transition:.2s;min-width:0}.client-card:hover{border-color:var(--gold);transform:translateY(-3px)}.client-top{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px}.tag{font-size:.7rem;letter-spacing:.07em;text-transform:uppercase;font-weight:800;color:var(--gold-dark);background:var(--gold-soft);border:1px solid transparent;border-radius:999px;padding:5px 10px}.client-icon{color:var(--gold);flex-shrink:0}.result-count{color:var(--muted);font-size:.9rem}
 
 .featured-card{overflow:hidden;padding:0}.featured-body{padding:26px}.featured-kicker{color:var(--gold-dark);font-weight:800;letter-spacing:.13em;text-transform:uppercase;font-size:.72rem}.featured-band{height:8px;background:linear-gradient(90deg,var(--gold),#7B6437,var(--navy))}.credential{display:flex;gap:18px;align-items:flex-start}.credential .card-icon{flex:0 0 auto;margin:0}.testimonial{font-family:'Playfair Display','Noto Sans Bengali','Noto Sans Arabic','Noto Sans SC','Noto Sans TC','Noto Sans JP',serif;font-size:1.15rem;line-height:1.55}.author{margin-top:18px;font-weight:800;color:var(--gold-dark);font-size:.92rem}
+.award-card{display:grid;grid-template-columns:minmax(180px,260px) minmax(0,1fr);align-items:center;gap:28px}.award-card img{display:block;width:100%;max-width:260px;height:auto;border-radius:14px}.award-card h3{margin:8px 0 12px}.recommendation-card{margin-bottom:20px;border-color:rgba(198,166,107,.5)}.recommendation-author{display:flex;align-items:center;gap:16px;margin:16px 0}.recommendation-author img{width:56px;height:56px;flex:0 0 56px;object-fit:cover;border-radius:50%;border:2px solid var(--gold)}.recommendation-author h3{margin:0 0 4px}.recommendation-author p{font-size:.85rem;line-height:1.5;margin:0}.recommendation-card .testimonial{margin:14px 0}
+@media(max-width:700px){.award-card{grid-template-columns:minmax(0,1fr)}.award-card img{max-width:230px;margin:auto}}
 
 .gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;max-width:1020px;margin:0 auto}.gallery a{display:block;position:relative;border-radius:14px;overflow:hidden;border:1px solid var(--line);box-shadow:0 6px 18px rgba(16,29,54,.06);aspect-ratio:3/2}.gallery-cap{position:absolute;left:0;right:0;bottom:0;padding:22px 14px 10px;background:linear-gradient(transparent,rgba(11,18,32,.82));color:#F5EFE0;font-size:.8rem;font-weight:700;letter-spacing:.02em}.gallery img{width:100%;height:100%;aspect-ratio:auto;object-fit:cover;object-position:center 22%;display:block;transition:.3s}.gallery a:hover img{transform:scale(1.04)}
 .video-frame{position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#000}.video-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
@@ -379,7 +381,7 @@ html.no-js .reveal, .reveal.fallback-visible{opacity:1!important;transform:none!
   <div class="wrap nav">
     <a class="brand" href="#home" aria-label="Mithun Mutsuddi home">
       <span class="mark">
-        <img class="protect-img" draggable="false" src="images/avatar-96.webp" data-asset="avatar" alt="Mithun Mutsuddi" width="44" height="44" decoding="async">
+        <img class="protect-img" draggable="false" src="images/avatar-96.webp?v=20261202" data-asset="avatar" alt="Mithun Mutsuddi" width="44" height="44" decoding="async">
         <span class="mark-monogram" aria-hidden="true">MM</span>
       </span>
       <span class="brand-text"><strong>MITHUN MUTSUDDI</strong><small>Finance • Audit • Governance</small></span>
@@ -414,7 +416,7 @@ html.no-js .reveal, .reveal.fallback-visible{opacity:1!important;transform:none!
     </div>
     <div class="portrait-card">
       <span class="status">Assistant Manager</span>
-      <img class="protect-img" draggable="false" src="images/avatar-400.webp" data-asset="avatar" alt="Portrait of Mithun Mutsuddi" width="400" height="400" fetchpriority="high" decoding="async">
+      <img class="protect-img" draggable="false" src="images/avatar-400.webp?v=20261202" srcset="images/avatar-400.webp?v=20261202 400w, images/avatar-800.webp?v=20261202 800w" sizes="(max-width: 480px) 80vw, 340px" data-asset="avatar" alt="Portrait of Mithun Mutsuddi" width="400" height="400" fetchpriority="high" decoding="async">
       <div class="portrait-info"><strong>Mithun Mutsuddi, CA(cc)</strong><span>Assistant Manager, Internal Audit, Control &amp; Compliance<br>Agata Feed Mills Limited</span></div>
     </div>
   </div>
@@ -601,6 +603,21 @@ html.no-js .reveal, .reveal.fallback-visible{opacity:1!important;transform:none!
   </div>
 </div></section>
 
+<!-- Honors & Awards -->
+<section id="honors" style="padding-top:0"><div class="wrap">
+  <div class="section-head reveal"><div><p class="section-no">Recognition</p><h2>Honors &amp; Awards</h2></div><p class="section-intro">Recognition for outstanding performance at the Shishu Academy Book Fair.</p></div>
+  <article class="card award-card reveal">
+    <img src="images/duranto-award.webp" alt="Duranto miniature sculpture awarded by Bangladesh Shishu Academy" width="341" height="385" loading="lazy" decoding="async">
+    <div>
+      <p class="featured-kicker">December 2018 • Bangladesh Shishu Academy</p>
+      <h3>Best Book Sells Representative</h3>
+      <p>Recognized for outstanding sales performance while representing Dyu Publication at the Shishu Academy Book Fair. The award was a &ldquo;Duranto&rdquo; miniature sculpture for &ldquo;Best Salesperson.&rdquo;</p>
+      <p class="note">Associated with Dyu Publication.</p>
+      <a class="text-btn" href="https://www.linkedin.com/in/mithun-mutsuddi/details/honors/" target="_blank" rel="noopener noreferrer">View honor on LinkedIn →</a>
+    </div>
+  </article>
+</div></section>
+
 <!-- Voluntary Services & Extracurricular Activities -->
 <section id="voluntary" style="padding-top:0"><div class="wrap">
   <div class="section-head reveal"><div><p class="section-no">Leadership, Civic &amp; Cultural Engagement</p><h2>Voluntary Services &amp; Extracurricular Activities</h2></div><p class="section-intro">Community leadership, cadet discipline, cultural stewardship and editorial service alongside academic and professional life.</p></div>
@@ -695,7 +712,16 @@ html.no-js .reveal, .reveal.fallback-visible{opacity:1!important;transform:none!
 </div></section>
 
 <section id="testimonials"><div class="wrap">
-  <div class="section-head reveal"><div><p class="section-no">07 — Recommendations</p><h2>Professional Endorsements</h2></div><p class="section-intro">Endorsements from audit firm leadership and corporate finance heads reflecting engagement quality, control discipline and ethical standards.</p></div>
+  <div class="section-head reveal"><div><p class="section-no">07 — Recommendations</p><h2>Recommendations &amp; Endorsements</h2></div><p class="section-intro">A LinkedIn recommendation alongside earlier professional feedback on audit and financial-control work.</p></div>
+  <article class="card recommendation-card reveal">
+    <p class="featured-kicker">LinkedIn recommendation • November 29, 2026</p>
+    <div class="recommendation-author">
+      <img src="images/rm-shobuz.webp?v=2" alt="Rm Shobuz" width="390" height="390" loading="lazy" decoding="async">
+      <div><h3>Rm Shobuz</h3><p>Program Manager-Audit at Eco-Social Development Organization (ESDO)</p></div>
+    </div>
+    <p class="testimonial">&ldquo;From day one, Mithun Mutsuddi stood out for their sharp analytical mindset, strong grasp of accounting standards, and eagerness to take ownership of complex workpapers.&rdquo;</p>
+    <p class="note">Excerpt from the supplied LinkedIn screenshot. <a href="https://www.linkedin.com/in/mithun-mutsuddi/details/recommendations/" target="_blank" rel="noopener noreferrer">View recommendation on LinkedIn →</a></p>
+  </article>
   <div class="grid-2">
     <article class="card reveal"><p class="testimonial">&ldquo;Mithun has demonstrated exceptional analytical capabilities during statutory and internal audits. His meticulous attention to compliance and ERP integration significantly added value to complex audit assignments.&rdquo;</p><p class="author">— Partner<br><span class="muted">Chartered Accountants Firm</span></p></article>
     <article class="card reveal"><p class="testimonial">&ldquo;A highly reliable professional in financial control and inventory compliance. His ethical standards and ability to resolve critical accounting issues are commendable.&rdquo;</p><p class="author">— Head of Finance &amp; Accounts<br><span class="muted">Solar Electro Bangladesh Limited</span></p></article>
